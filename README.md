@@ -11,10 +11,17 @@
 <table>
   <tr>
     <td width="33%" valign="top"><img src="anh/buoc-1.png" alt="Bảng đáp án A, B, C, D"><br><br><b>1. Nhập đáp án</b><br>Bấm vào ô tròn hoặc gõ A, B, C, D.</td>
-    <td width="33%" valign="top"><img src="anh/buoc-2.png" alt="Điện thoại đang chụp phiếu"><br><br><b>2. Chụp phiếu</b><br>Ảnh sang laptop qua Bluetooth, app chấm ngay.</td>
+    <td width="33%" valign="top"><img src="anh/buoc-2.png" alt="Điện thoại đang chụp phiếu"><br><br><b>2. Chụp phiếu</b><br>Dùng điện thoại Android hoặc iPhone. Ảnh sang laptop, app chấm ngay.</td>
     <td width="33%" valign="top"><img src="anh/buoc-3.png" alt="Danh sách học sinh và điểm"><br><br><b>3. Lấy bảng điểm</b><br>Xuất ra Excel, Word hoặc PDF.</td>
   </tr>
 </table>
+
+## Chấm được phiếu nào
+
+- Phiếu tô tối đa 50 câu A, B, C, D.
+- Phiếu 3 phần: 12 câu A, B, C, D, 2 câu Đúng/Sai, 4 câu trả lời ngắn.
+
+Chỗ nào tô chưa rõ, app để thầy cô xem lại, không tự đoán.
 
 ## Xem thử
 
@@ -35,7 +42,9 @@
 
 ## Yêu cầu
 
-Laptop Windows 10 hoặc 11 (64-bit), có Bluetooth.
+- Laptop Windows 10 hoặc 11 (64-bit).
+- Điện thoại Android: nối laptop qua Bluetooth hoặc cáp USB.
+- iPhone: chung Wi-Fi với laptop, không cần cài app. Phần này mới có từ bản 1.10.0, thầy cô thử vài tờ trước khi chụp cả lớp.
 
 ## Giấy phép
 
